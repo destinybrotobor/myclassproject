@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>MyClass — E‑Learning Home</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container header-inner">
+            <a class="logo" href="#">MyClass</a>
+            <button class="nav-toggle" aria-label="Open menu">☰</button>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#courses">Courses</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a class="btn" href="#">Get Started</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container">
+                <h1>Learn new skills online</h1>
+                <p>Interactive courses, expert instructors, and certificates to advance your career.</p>
+                <a class="cta" href="#courses">Browse Courses</a>
+            </div>
+        </section>
+
+        <section class="features container">
+            <div class="feature">
+                <h3>Expert Tutors</h3>
+                <p>Guidance from industry professionals.</p>
+            </div>
+            <div class="feature">
+                <h3>Learn Flexible</h3>
+                <p>Study at your own pace, anywhere.</p>
+            </div>
+            <div class="feature">
+                <h3>Certification</h3>
+                <p>Earn certificates to showcase skills.</p>
+            </div>
+        </section>
+
+        <section id="courses" class="courses container">
+            <h2>Popular Courses</h2>
+            <div class="grid">
+                <article class="course">
+                    <h3>Web Development</h3>
+                    <p>Build modern websites with HTML, CSS, and JS.</p>
+                    <a href="#">View</a>
+                </article>
+                <article class="course">
+                    <h3>Data Science</h3>
+                    <p>Learn Python, data analysis, and machine learning.</p>
+                    <a href="#">View</a>
+                </article>
+                <article class="course">
+                    <h3>Design Basics</h3>
+                    <p>Fundamentals of UX/UI and visual design.</p>
+                    <a href="#">View</a>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <p>&copy; 2025 MyClass. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        (function () {
+            const toggle = document.querySelector('.nav-toggle');
+            const nav = document.querySelector('.main-nav');
+            toggle && toggle.addEventListener('click', function () {
+                nav.classList.toggle('open');
+            });
+        })();
+    </script>
+</body>
+</html>

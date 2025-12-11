@@ -1,0 +1,249 @@
+:root {
+    --bg: #f6f8fb;
+    --surface: #ffffff;
+    --primary: #2b6ef6;
+    --accent: #06b6d4;
+    --muted: #6b7280;
+    --max-width: 1100px;
+}
+
+* {
+    box-sizing: border-box
+}
+
+html,
+body {
+    height: 100%
+}
+
+body {
+    margin: 0;
+    font-family: system-ui, -apple-system, Segoe UI, Roboto, 'Helvetica Neue', Arial;
+    background: var(--bg);
+    color: #0f172a;
+    -webkit-font-smoothing: antialiased;
+}
+
+.container {
+    max-width: var(--max-width);
+    margin: 0 auto;
+    padding: 0 1rem
+}
+
+/* Header */
+.site-header {
+    background: var(--surface);
+    box-shadow: 0 1px 0 rgba(15, 23, 42, 0.04);
+    position: sticky;
+    top: 0;
+    z-index: 20
+}
+
+.header-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0.75rem 0
+}
+
+.logo {
+    font-weight: 700;
+    color: var(--primary);
+    text-decoration: none
+}
+
+.nav-toggle {
+    background: transparent;
+    border: 0;
+    font-size: 1.4rem;
+    padding: 0.25rem 0;
+    color: var(--muted)
+}
+
+.main-nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 4px;
+    display: flex;
+    gap: 0.5rem;
+    align-items: center
+}
+
+.main-nav a {
+    color: inherit;
+    text-decoration: none;
+    padding: 0.45rem 0.6rem;
+    border-radius: 6px;
+    display: inline-block;
+}
+
+.main-nav a:hover {
+    background: rgba(11, 22, 60, 0.04)
+}
+
+.main-nav .btn {
+    background: var(--primary);
+    color: white;
+    padding: 0.45rem 0.8rem
+}
+
+/* Mobile: hide nav by default, show when .open */
+.main-nav {
+    display: none
+}
+
+.main-nav.open {
+    display: block;
+    background: transparent;
+    padding-top: 0.5rem
+}
+
+.main-nav ul {
+    flex-direction: column;
+    align-items: flex-start
+}
+
+/* Hero */
+.hero {
+    background: linear-gradient(180deg, var(--primary) 0%, #4f8cff 100%);
+    color: white;
+    padding: 3.5rem 0;
+    text-align: center
+}
+
+.hero h1 {
+    margin: 0 0 0.5rem;
+    font-size: 1.6rem
+}
+
+.hero p {
+    margin: 0 0 1rem;
+    color: rgba(255, 255, 255, 0.9)
+}
+
+.cta {
+    display: inline-block;
+    background: white;
+    color: var(--primary);
+    padding: 0.65rem 1rem;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 600
+}
+
+/* Features */
+.features {
+    display: grid;
+    gap: 1rem;
+    padding: 2rem 0;
+    margin: 10px auto;
+}
+
+.feature {
+    background: var(--surface);
+    padding: 1rem;
+    border-radius: 8px;
+    box-shadow: 0 1px 2px rgba(2, 6, 23, 0.04)
+}
+
+.feature h3 {
+    margin: 0 0 0.4rem;
+    font-size: 1.05rem
+}
+
+.feature p {
+    margin: 0;
+    color: var(--muted)
+}
+
+/* Courses */
+.courses {
+    padding: 1.5rem 0
+}
+
+.courses h2 {
+    margin: 0 0 1rem;
+    font-size: 1.1rem
+}
+
+.grid {
+    display: grid;
+    gap: 1rem
+}
+
+.course {
+    background: var(--surface);
+    padding: 1rem;
+    border-radius: 8px;
+    box-shadow: 0 1px 2px rgba(2, 6, 23, 0.04)
+}
+
+.course h3 {
+    margin: 0 0 0.4rem
+}
+
+.course p {
+    margin: 0 0 0.8rem;
+    color: var(--muted)
+}
+
+.course a {
+    color: var(--primary);
+    text-decoration: none;
+    font-weight: 600
+}
+
+/* Footer */
+.site-footer {
+    padding: 1rem 0;
+    background: transparent;
+    text-align: center;
+    color: var(--muted)
+}
+
+/* Larger screens */
+@media(min-width:700px) {
+    .nav-toggle {
+        display: none
+    }
+
+    .main-nav {
+        display: block
+    }
+
+    .main-nav ul {
+        flex-direction: row
+    }
+
+    .hero h1 {
+        font-size: 2rem
+    }
+
+    .hero {
+        padding: 4.5rem 0
+    }
+
+    .features {
+        grid-template-columns: repeat(3, 1fr)
+    }
+
+    .grid {
+        grid-template-columns: repeat(3, 1fr)
+    }
+}
+
+@media(min-width:1000px) {
+    .container {
+        padding: 0 2rem
+    }
+
+    .hero h1 {
+        font-size: 2.4rem
+    }
+}
+
+/* Small accessibility tweaks */
+a:focus {
+    outline: 2px solid rgba(43, 110, 246, 0.2);
+    outline-offset: 2px
+}
